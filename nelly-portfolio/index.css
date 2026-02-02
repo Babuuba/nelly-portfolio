@@ -1,0 +1,27 @@
+:root {
+  font-family: system-ui, -apple-system, 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background-color: #2d1b3d;
+  color: #ffffff;
+}
+
+a {
+  font-weight: 500;
+  color: #c77dff;
+  text-decoration: inherit;
+}
+
+a:hover {
+  color: #c77dff;
+}
